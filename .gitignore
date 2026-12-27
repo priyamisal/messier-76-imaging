@@ -1,0 +1,25 @@
+# Python cache and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# MATLAB autosave files
+*.asv
+
+# Scientific datasets (excluded by default)
+/data/*
+!/data/README.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
