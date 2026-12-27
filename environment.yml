@@ -1,0 +1,15 @@
+name: m76-imaging
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12.16
+  - astropy=8.0.3
+  - numpy=2.5.5
+  - matplotlib=3.11.2
+  - scipy=1.18.1
+  - reproject=0.21.0
+  - photutils=3.2.0
+  - pytest=9.2.0
+  - ipykernel=7.4.0
