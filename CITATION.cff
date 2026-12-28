@@ -3,6 +3,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the following metadata and acknowledge the original observational contributors."
 title: "Messier 76: Narrowband Astronomical Imaging and Analysis"
 type: software
+version: "1.0.0"
+license: MIT
 authors:
   - family-names: Misal
     given-names: Priya

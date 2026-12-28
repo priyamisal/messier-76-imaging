@@ -26,6 +26,8 @@ software are documented in this file.
 - Scientific methodology documentation.
 - Academic references and contributor acknowledgments.
 - Machine-readable software citation metadata.
+- MIT software license with explicit observational data exclusions.
+- Version 1.0.0 software citation metadata.
 
 ### Fixed
 
