@@ -1,0 +1,2 @@
+filter,reference_sources,detected_sources,matched_stars,median_dx_pixels,median_dy_pixels,median_residual_pixels,rms_residual_pixels,pixel_scale_arcsec,rms_residual_arcsec,p95_residual_pixels
+OIII,141,295,59,1.2640232415527635,-0.014387801218845198,1.4994996719248248,1.5977745543811819,0.7566662910637334,1.2089821460196184,2.5069553843867993

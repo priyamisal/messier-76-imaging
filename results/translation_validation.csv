@@ -1,0 +1,2 @@
+filter,total_matches,training_matches,held_out_matches,random_seed,correction_dx_pixels,correction_dy_pixels,held_out_rms_before_pixels,held_out_rms_after_pixels,improvement_percent
+OIII,59,41,18,42,-1.150281660591986,0.16092241917885985,1.5887463337234875,0.996943786246683,37.24965621729041

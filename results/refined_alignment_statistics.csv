@@ -1,0 +1,2 @@
+filter,held_out_stars,retained_stars,retention_fraction,rms_before_pixels,rms_after_pixels,rms_before_arcsec,rms_after_arcsec,improvement_percent
+OIII,18,18,1.0,1.5887463337234875,1.011216969318302,1.2021507957796558,0.7651537936347886,36.35126339216474
