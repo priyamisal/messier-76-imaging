@@ -1,0 +1,3 @@
+filter,lower_percentile,upper_percentile,lower_limit,upper_limit
+Halpha,50.0,99.8,7.4034507274627686,171.1708593139654
+OIII,50.0,99.8,6.177557468414307,166.91213568115273
