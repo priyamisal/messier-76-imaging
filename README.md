@@ -315,6 +315,17 @@ the excluded data directory.
 - [Astrometric Registration and Validation](docs/astrometric_registration.md)
 - [Narrowband Color Composition and Morphological Analysis](docs/color_composites_and_profiles.md)
 - [Automated Scientific Testing](docs/testing.md)
+- [Academic References](docs/references.md)
+- [Contributor Acknowledgments](docs/contributors.md)
+- [Software Changelog](CHANGELOG.md)
+
+## Citation
+
+Software citation metadata is provided in
+[`CITATION.cff`](CITATION.cff).
+
+Original observational contributors and scientific
+software references are documented separately.
 
 ## Scientific Limitations
 

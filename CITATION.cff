@@ -1,0 +1,21 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata and acknowledge the original observational contributors."
+title: "Messier 76: Narrowband Astronomical Imaging and Analysis"
+type: software
+authors:
+  - family-names: Misal
+    given-names: Priya
+    affiliation: Florida Institute of Technology
+repository-code: "https://github.com/priyamisal/messier-76-imaging"
+abstract: "A reproducible scientific Python pipeline for astrometric registration, narrowband color composition, and morphological analysis of Messier 76 using H-alpha and [O III] astronomical observations."
+keywords:
+  - astronomy
+  - astrophysics
+  - astronomical imaging
+  - planetary nebulae
+  - narrowband imaging
+  - astrometric registration
+  - scientific computing
+  - Python
+  - reproducible research
