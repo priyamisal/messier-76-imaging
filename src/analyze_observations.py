@@ -155,7 +155,8 @@ def main():
     ) as file:
         writer = csv.DictWriter(
             file,
-            fieldnames=list(rows[0]),
+            fieldnames=list(rows[0].keys()),
+            lineterminator="\n",
         )
 
         writer.writeheader()

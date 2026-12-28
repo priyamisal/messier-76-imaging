@@ -254,6 +254,7 @@ def main():
         writer = csv.DictWriter(
             file,
             fieldnames=list(summary),
+            lineterminator="\n",
         )
 
         writer.writeheader()
@@ -269,6 +270,7 @@ def main():
         writer = csv.DictWriter(
             file,
             fieldnames=list(detailed_rows[0]),
+            lineterminator="\n",
         )
 
         writer.writeheader()

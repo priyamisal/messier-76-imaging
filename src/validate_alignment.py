@@ -239,6 +239,7 @@ def main():
         writer = csv.DictWriter(
             file,
             fieldnames=list(summary),
+            lineterminator="\n",
         )
 
         writer.writeheader()
@@ -251,7 +252,7 @@ def main():
         newline="",
         encoding="utf-8",
     ) as file:
-        writer = csv.writer(file)
+        writer = csv.writer(file, lineterminator="\n")
 
         writer.writerow([
             "reference_x",

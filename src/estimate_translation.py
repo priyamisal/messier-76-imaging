@@ -119,6 +119,7 @@ def main():
         writer = csv.DictWriter(
             file,
             fieldnames=list(summary),
+            lineterminator="\n",
         )
 
         writer.writeheader()
@@ -136,6 +137,7 @@ def main():
         writer = csv.DictWriter(
             file,
             fieldnames=list(rows[0]) + ["split"],
+            lineterminator="\n",
         )
 
         writer.writeheader()

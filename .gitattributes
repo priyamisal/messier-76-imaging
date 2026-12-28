@@ -1,0 +1,2 @@
+# Preserve canonical line endings for reproducible numerical summaries.
+results/*.csv text eol=lf
