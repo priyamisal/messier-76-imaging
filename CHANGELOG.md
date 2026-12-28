@@ -27,6 +27,14 @@ software are documented in this file.
 - Academic references and contributor acknowledgments.
 - Machine-readable software citation metadata.
 
+### Fixed
+
+- Standardized CSV output to LF line endings.
+- Added `.gitattributes` to preserve canonical line endings
+  in archived numerical summaries.
+- Resolved byte-level reproducibility mismatches in fresh
+  Git checkouts without altering scientific values.
+
 ### Validated
 
 - 23 of 23 automated tests passed.
@@ -35,9 +43,19 @@ software are documented in this file.
   reproduced byte-for-byte on the tested system.
 - Morphological comparison evaluated across 15
   profile geometries.
+- Successful clean-clone reproducibility audit.
+- 21 automated tests passed without observational data,
+  with two observation-dependent tests intentionally skipped.
+- All 23 tests passed with original observations supplied.
+- All seven archived numerical summaries reproduced
+  byte-for-byte from a fresh checkout.
+- Clean working tree maintained after pipeline execution.
 
 ### Publication Status
 
-Public release remains pending final reproducibility
-review and applicable observational data-use,
+The clean-clone reproducibility audit has been completed
+successfully.
+
+Public release remains pending final repository review
+and clarification of applicable observational data-use,
 attribution, and authorship requirements.

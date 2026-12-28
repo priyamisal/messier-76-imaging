@@ -140,3 +140,41 @@ See the accompanying scientific documentation:
 
 - [Astrometric Registration and Validation](astrometric_registration.md)
 - [Narrowband Color Composition and Morphological Analysis](color_composites_and_profiles.md)
+
+## Clean-Clone Reproducibility Audit
+
+A clean-clone reproducibility audit was conducted on
+December 27, 2026, using Windows and the existing
+`m76-imaging` Conda environment.
+
+The initial audit identified a byte-level reproducibility
+issue caused by inconsistent LF and CRLF line endings
+in CSV files.
+
+This issue was resolved by explicitly standardizing CSV
+writer line terminators and introducing a `.gitattributes`
+rule for archived numerical summaries.
+
+No scientific measurements or archived numerical values
+were changed.
+
+### Verification Results
+
+| Validation | Result |
+| --- | --- |
+| Audited commit | `8e7fe1b` |
+| Tests without observational data | 21 passed, 2 skipped |
+| Tests with observational data | 23 passed |
+| Original FITS integrity checks | 2/2 verified |
+| Byte-for-byte identical archived summaries | 7/7 |
+| Complete pipeline runtime | 56.86 seconds |
+| Final Git working tree | Clean |
+
+The original observational FITS files were supplied locally
+and remained excluded from version control.
+
+The successful audit demonstrates reproducibility from a
+fresh repository checkout under the tested software
+environment. Reproducibility across different operating
+systems or newly created environments has not been
+independently established.

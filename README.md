@@ -253,18 +253,26 @@ the relevant integrity tests to fail.
 ## Verified Reproducibility
 
 The complete pipeline was successfully executed on
-December 27, 2026, using the configured Windows
+December 27, 2026, and subsequently reproduced from a
+fresh GitHub checkout using the same configured Windows
 scientific Python environment.
 
 | Validation | Result |
-|------------|--------|
-| Automated tests | 23/23 passed |
+| --- | --- |
+| Automated tests with observations | 23/23 passed |
+| Automated tests without observations | 21 passed, 2 skipped |
 | Original observation checksums | 2/2 verified |
 | Archived numerical summary comparisons | 7/7 identical |
-| Complete scientific pipeline runtime | 57.74 seconds |
+| Clean-clone pipeline runtime | 56.86 seconds |
+| Final Git working tree | Clean |
 
-The numerical comparisons were byte-for-byte identical
-on the tested system.
+All seven archived numerical summaries were reproduced
+byte-for-byte without modifying the original observations
+or archived results.
+
+Detailed audit procedures, CSV line-ending corrections,
+and verification limitations are documented in
+[Automated Scientific Testing](docs/testing.md#clean-clone-reproducibility-audit).
 
 Identical results across different operating systems
 or dependency configurations have not been established.
