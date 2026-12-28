@@ -376,13 +376,20 @@ Publication clarification has been requested.
 
 ## Project Status
 
-The scientific analysis and automated testing workflow
-have been implemented and validated on the tested
-local system.
+The scientific imaging and analysis pipeline has been implemented,
+tested, and validated on the configured Windows scientific
+Python environment.
 
-Public release remains pending final documentation,
-reproducibility review, and applicable publication
-permissions.
+A successful clean-clone reproducibility audit confirmed that
+all seven archived numerical summaries could be reproduced
+byte-for-byte while preserving the original observational files.
+
+Version 1.0.0 is being prepared as the initial software release,
+restricted to H-alpha and [O III] narrowband imaging and analysis.
+
+Broadband B, V, and R observations are outside the scope of
+this release and may be considered in future development,
+subject to applicable data-use and attribution requirements.
 
 ## License
 

@@ -54,14 +54,20 @@ References](references.md).
 The original observing-project collaborators have
 expressed approval for publication of the project.
 
-However, final public distribution of derived scientific
-products remains subject to the applicable Skynet
+The subsequent scientific software project was developed
+outside the original SPS 3020 coursework and is maintained
+separately from the original group observing project.
+
+Version 1.0.0 is restricted to the original H-alpha and
+[O III] narrowband observations. Broadband B, V, and R
+observations are excluded from this release.
+
+Original observational FITS files are not distributed
+through this repository. Observational data and derived
+scientific products remain subject to applicable Skynet
 data-use, attribution, and authorship requirements.
 
-Publication clarification has been requested.
+Publication clarification has been requested from Skynet.
 
 Software citation metadata does not establish final
 authorship for an astronomical research publication.
-
-Final attribution requirements will be reviewed
-before public release.

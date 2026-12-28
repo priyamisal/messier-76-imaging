@@ -55,9 +55,16 @@ software are documented in this file.
 
 ### Publication Status
 
-The clean-clone reproducibility audit has been completed
-successfully.
+The scientific pipeline, automated validation, clean-clone
+reproducibility audit, and software licensing review have been
+completed successfully.
 
-Public release remains pending final repository review
-and clarification of applicable observational data-use,
-attribution, and authorship requirements.
+Version 1.0.0 is being prepared as the initial release of the
+H-alpha and [O III] narrowband scientific imaging software.
+
+Original observational FITS files remain excluded from repository
+distribution.
+
+Broadband B, V, and R observations are not included in this release.
+Their potential inclusion in future versions remains subject to
+applicable data-use, attribution, and authorship requirements.
