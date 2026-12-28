@@ -4,7 +4,7 @@
 All notable changes to the Messier 76 scientific imaging
 software are documented in this file.
 
-## [Unreleased]
+## [1.0.0] - 2026-12-27
 
 ### Added
 
@@ -59,8 +59,8 @@ The scientific pipeline, automated validation, clean-clone
 reproducibility audit, and software licensing review have been
 completed successfully.
 
-Version 1.0.0 is being prepared as the initial release of the
-H-alpha and [O III] narrowband scientific imaging software.
+Version 1.0.0 is the initial release of the H-alpha
+and [O III] narrowband scientific imaging software.
 
 Original observational FITS files remain excluded from repository
 distribution.

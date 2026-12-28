@@ -384,8 +384,8 @@ A successful clean-clone reproducibility audit confirmed that
 all seven archived numerical summaries could be reproduced
 byte-for-byte while preserving the original observational files.
 
-Version 1.0.0 is being prepared as the initial software release,
-restricted to H-alpha and [O III] narrowband imaging and analysis.
+Version 1.0.0 is the initial software release, restricted
+to H-alpha and [O III] narrowband imaging and analysis.
 
 Broadband B, V, and R observations are outside the scope of
 this release and may be considered in future development,
