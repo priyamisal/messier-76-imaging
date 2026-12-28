@@ -62,6 +62,16 @@ and authorship requirements.
 
 Publication clarification has been requested from Skynet.
 
+The repository's [MIT License](../LICENSE) applies to the
+scientific software and associated software documentation.
+It does not grant redistribution rights for the original
+observational FITS files or observationally derived
+scientific products.
+
+The present project is restricted to the original H-alpha
+and [O III] narrowband observations. Broadband B, V, and R
+observations are not included or used in this software release.
+
 ## Scientific Limitations
 
 The available observations do not establish absolute or

@@ -383,3 +383,20 @@ local system.
 Public release remains pending final documentation,
 reproducibility review, and applicable publication
 permissions.
+
+## License
+
+The scientific software, source code, automated tests, and original
+software documentation are licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Priya Misal.
+
+The MIT License applies to the software and associated documentation
+and does not extend to the original observational FITS files or
+observationally derived scientific products.
+
+Observational data-use, distribution, and attribution considerations
+are documented in [Observational Data and Provenance](data/README.md).
+
+Third-party software dependencies remain subject to their respective
+licenses.
